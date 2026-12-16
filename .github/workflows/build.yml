@@ -1,0 +1,25 @@
+name: APK
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      N: ${{ github.run_number }}
+      BUILD_NUMBER: ${{ github.run_number }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - run: unzip -q app.zip -d src
+      - run: bash ./gradlew --no-daemon assembleDebug
+        working-directory: src
+      - run: |
+          cp src/app/build/outputs/apk/debug/*.apk english90.apk
+          gh release create "test-$N" english90.apk --title "APK $N" --notes "test"
