@@ -1,0 +1,16 @@
+{
+  "name": "60일 영어 듣기",
+  "short_name": "영어 듣기",
+  "description": "문장 300개와 단어 2,942개를 하루 한 시간씩 60일 동안 듣는 앱",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2b3bd6",
+  "theme_color": "#eceff8",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
