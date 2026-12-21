@@ -1,0 +1,15 @@
+{
+  "name": "아파트 전기·난방 부과",
+  "short_name": "아파트 부과",
+  "description": "아파트 전기요금·지역난방 열요금을 세대별로 계산하는 관리사무소용 앱",
+  "lang": "ko",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
