@@ -1,0 +1,17 @@
+{
+  "id": "./index.html",
+  "name": "APTP 아파트 관리 실무",
+  "short_name": "APTP",
+  "description": "아파트 관리과장과 전기과장을 위한 실무 앱",
+  "lang": "ko",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a4da2",
+  "theme_color": "#0a4da2",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-mask.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
